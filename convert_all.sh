@@ -20,7 +20,8 @@ for i in $(seq -w 0 21); do
     OUTPUT_BAG="$OUTPUT_BAGS_DIR/kitti_sequence_$i"
 
     # Sequences 11 to 21 don't have poses
-    if [ "$i" -ge 11 ]; then
+    # Force base 10 interpretation to avoid octal error with 08/09
+    if [ "$((10#$i))" -ge 11 ]; then
         POSE_FILE="none"
     else
         POSE_FILE="$KITTI_POSE_DIR/$i.txt"
