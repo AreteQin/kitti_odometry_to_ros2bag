@@ -24,6 +24,12 @@ A ROS 2 (Humble+) C++ package and bash script to convert the **KITTI Odometry da
 - `cv_bridge`
 - OpenCV
 
+If you encounter an error like `Could not load/open plugin with storage id 'mcap'`, you need to install the MCAP storage plugin for your ROS 2 distribution:
+
+```bash
+sudo apt install ros-$ROS_DISTRO-rosbag2-storage-mcap
+```
+
 ## Building
 
 Make sure you have sourced your ROS 2 environment, then compile the workspace using `colcon`:
