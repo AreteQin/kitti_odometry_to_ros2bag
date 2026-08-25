@@ -12,18 +12,9 @@ A ROS 2 (Humble+) C++ package and bash script to convert the **KITTI Odometry da
 - Provides a bash script (`convert_all.sh`) to automatically batch-convert sequences 00 to 21.
 
 ## Dependencies
-
-- ROS 2 (Humble, Iron, Jazzy or later)
-- sudo apt install ros-humble-rosbag2-storage-mcap
-- `rclcpp`
-- `rosbag2_cpp`
-- `rosbag2_storage_mcap`
-- `sensor_msgs`
-- `nav_msgs`
-- `tf2_msgs`
-- `geometry_msgs`
-- `cv_bridge`
-- OpenCV
+```
+sudo apt install ros-$ROS_DISTRO-rosbag2-storage-mcap ros-$ROS_DISTRO-rclcpp ros-$ROS_DISTRO-rosbag2-cpp ros-$ROS_DISTRO-sensor-msgs ros-$ROS_DISTRO-nav-msgs ros-$ROS_DISTRO-tf2-msgs ros-$ROS_DISTRO-geometry-msgs ros-$ROS_DISTRO-cv-bridge libopencv-dev
+```
 
 ## Building
 
